@@ -60,14 +60,14 @@ export default async function ExplorarPage({ searchParams }: Props) {
       {/* Controles de Paginação Server-Side */}
       <div className="flex justify-center gap-4 items-center">
         {info.prev ? (
-          <Link href={criarLinkPaginacao(paginaAtual - 1)} className="px-4 py-2 bg-slate-200 rounded hover:bg-slate-300 font-medium">
+          <Link href={criarLinkPaginacao(paginaAtual - 1)} className="px-4 py-2 bg-slate-700 text-white rounded hover:bg-slate-300 font-medium">
             Anterior
           </Link>
         ) : (
           <span className="px-4 py-2 bg-gray-100 text-gray-400 rounded cursor-not-allowed">Anterior</span>
         )}
 
-        <span className="font-semibold text-gray-700">
+        <span className="font-semibold text-white-700">
           Página {paginaAtual} de {info.pages}
         </span>
 

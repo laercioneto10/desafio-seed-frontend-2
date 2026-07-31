@@ -16,7 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${inter.className} bg-gray-50 text-gray-900 min-h-screen flex flex-col`}>
         <header className="bg-slate-900 text-white p-4 shadow-md">
           <div className="container mx-auto flex justify-between items-center">
-            <h1 className="text-xl font-bold">SeedDashboard</h1>
+            <h1 className="text-xl font-bold">Seed-Dashboard</h1>
             <nav>
               <Link href="/" className="mr-4 hover:text-blue-400">Início</Link>
               <Link href="/explorar" className="hover:text-blue-400">Explorar Vitrine</Link>

@@ -20,11 +20,11 @@ export default function Card({ character }: { character: Character }) {
         />
       </div>
       <div className="p-4">
-        <h2 className="text-xl font-bold truncate">{character.name}</h2>
+        <h2 className="text-xl font-bold text-gray-900 truncate">{character.name}</h2>
         <p className="text-gray-600 text-sm">{character.species}</p>
         <div className="mt-4 flex items-center">
           <span className={`w-3 h-3 rounded-full mr-2 ${character.status === 'Alive' ? 'bg-green-500' : character.status === 'Dead' ? 'bg-red-500' : 'bg-gray-400'}`}></span>
-          <span className="text-sm">{character.status}</span>
+            <span className="text-sm text-gray-700">{character.status}</span>        
         </div>
       </div>
     </div>
