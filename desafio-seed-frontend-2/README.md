@@ -2,20 +2,20 @@
 
 Projeto desenvolvido em Next.js (App Router) simulando um cenário real de desenvolvimento na Seed. O projeto consome a **Rick and Morty API** para apresentar uma vitrine paginada e filtrável.
 
-## 🚀 Como rodar o projeto localmente
+##  Como rodar o projeto localmente
 
 1. Clone o repositório
 2. Instale as dependências com `npm install`
 3. Execute o servidor de desenvolvimento com `npm run dev`
 4. Acesse `http://localhost:3000` no seu navegador.
 
-## 🔗 API Utilizada
+##  API Utilizada
 - **Nome:** Rick and Morty API
 - **Link:** [https://rickandmortyapi.com](https://rickandmortyapi.com)
 
 ---
 
-## 🧠 Perguntas de Reflexão Teórica
+##  Perguntas de Reflexão Teórica
 
 **1. Por que a busca inicial dos dados na rota `/explorar` foi feita em um Server Component em vez de um Client Component?**
 Realizar a requisição inicial no Server Component melhora drasticamente o FCP (First Contentful Paint) e o SEO da aplicação, já que o HTML é entregue ao navegador já preenchido com os dados. Além disso, reduz a quantidade de JavaScript que o cliente precisa baixar, evita requests em cascata (waterfall) e cria uma barreira de segurança, pois permite esconder possíveis chaves de API ou headers sensíveis no servidor.
